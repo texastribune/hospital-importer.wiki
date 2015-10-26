@@ -10,3 +10,4 @@ Hospital Data Update - Oct. 21, 2015
 + Add copy of `hospitals-2014.json` to data/10-21-15
 + Go back to Medicare.gov & download the files listed in `manifest.json` 
 + Update `manifest.json` with new file names.
++ Update `import.py` to set new variable, instead of `old_url` change to `old_url_2013`
